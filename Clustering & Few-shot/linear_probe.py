@@ -8,7 +8,7 @@ import random
 from utils.more_data import data_ablation
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
-from sim_embedding import replace_with_iterative_removal
+# from sim_embedding import replace_with_iterative_removal
 import clip
 
 

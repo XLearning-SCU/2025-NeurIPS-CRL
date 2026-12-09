@@ -1,0 +1,46 @@
+Namespace(gpu=0, data_path='/xlearning/honglin/datasets/multi-label', dataset='clevr4', seed=0, criterion='texture', all_text=500, shots=10)
+original image features:
+nmi: 1.46, acc: 13.29, ari: 0.62
+nmi: 0.97, acc: 12.89, ari: 0.34
+nmi: 1.47, acc: 13.84, ari: 0.64
+nmi: 1.88, acc: 13.20, ari: 0.46
+nmi: 1.45, acc: 13.78, ari: 0.63
+nmi: 0.97, acc: 12.87, ari: 0.33
+nmi: 1.47, acc: 13.79, ari: 0.63
+nmi: 0.78, acc: 12.79, ari: 0.27
+nmi: 0.84, acc: 12.69, ari: 0.30
+nmi: 0.78, acc: 12.81, ari: 0.26
+nmi: 1.33, acc: 13.28, ari: 0.55
+nmi: 1.46, acc: 13.31, ari: 0.63
+nmi: 1.28, acc: 13.63, ari: 0.54
+nmi: 0.78, acc: 12.77, ari: 0.26
+nmi: 0.98, acc: 12.90, ari: 0.34
+nmi: 1.41, acc: 13.77, ari: 0.61
+nmi: 0.79, acc: 12.81, ari: 0.27
+nmi: 0.78, acc: 12.78, ari: 0.26
+nmi: 1.13, acc: 13.10, ari: 0.44
+nmi: 0.84, acc: 12.68, ari: 0.29
+nmi_mean:  1.14, acc_mean:  13.15, ari_mean:  0.43
+torch.Size([10531, 80])
+new features:
+nmi: 11.65, acc: 26.06, ari: 7.39
+nmi: 10.26, acc: 25.82, ari: 6.30
+nmi: 11.14, acc: 25.70, ari: 6.47
+nmi: 9.42, acc: 23.56, ari: 5.89
+nmi: 11.34, acc: 26.68, ari: 6.64
+nmi: 11.16, acc: 25.78, ari: 6.48
+nmi: 10.17, acc: 23.50, ari: 5.68
+nmi: 12.44, acc: 26.49, ari: 7.26
+nmi: 10.48, acc: 25.77, ari: 5.78
+nmi: 10.58, acc: 24.86, ari: 6.51
+nmi: 9.01, acc: 22.71, ari: 5.24
+nmi: 10.07, acc: 25.41, ari: 6.33
+nmi: 10.13, acc: 25.47, ari: 6.34
+nmi: 11.37, acc: 25.52, ari: 6.47
+nmi: 9.63, acc: 23.74, ari: 5.73
+nmi: 9.81, acc: 23.46, ari: 6.02
+nmi: 10.30, acc: 25.09, ari: 6.27
+nmi: 12.23, acc: 25.37, ari: 7.04
+nmi: 10.63, acc: 26.08, ari: 5.93
+nmi: 10.61, acc: 25.76, ari: 5.95
+nmi_mean:  10.62, acc_mean:  25.14, ari_mean:  6.29

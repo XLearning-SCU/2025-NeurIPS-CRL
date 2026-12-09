@@ -29,3 +29,6 @@ venv/
 # Temporary files
 *.tmp
 *.log
+
+# Keep formal baseline experiment logs
+!experiment_results/baseline/**/*.log

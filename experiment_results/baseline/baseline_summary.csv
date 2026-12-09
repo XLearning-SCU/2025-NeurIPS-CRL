@@ -1,0 +1,9 @@
+dataset,criterion,method,feature_dim,NMI,ACC,ARI,1-shot,5-shot,10-shot
+clevr4,color,CLIP,512,0.69,12.14,0.21,26.85,57.33,69.99
+clevr4,color,CLIP+CRL,108,88.18,87.41,81.27,65.71,89.13,93.21
+clevr4,shape,CLIP,512,74.59,74.35,65.18,58.17,83.17,89.48
+clevr4,shape,CLIP+CRL,318,78.58,82.43,71.96,58.73,86.61,92.29
+clevr4,texture,CLIP,512,1.14,13.15,0.43,17.45,29.40,36.31
+clevr4,texture,CLIP+CRL,80,10.62,25.14,6.29,18.75,35.54,45.53
+clevr4,count,CLIP,512,9.42,18.90,5.68,17.50,23.43,25.45
+clevr4,count,CLIP+CRL,60,25.75,26.42,12.66,23.38,29.58,32.42

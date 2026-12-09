@@ -1,0 +1,47 @@
+Namespace(gpu=0, data_path='C:\\AI_Projects\\CRL_Datasets', dataset='clevr4', seed=0, criterion='count', all_text=500, shots=10)
+C:\Users\wxz\anaconda3\envs\crl\lib\site-packages\torch\jit\_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+prompt: objects with the count of 
+Accuracy for seed 0:  25.28
+Accuracy for seed 1:  25.82
+Accuracy for seed 2:  26.60
+Accuracy for seed 3:  25.28
+Accuracy for seed 4:  26.04
+Accuracy for seed 5:  24.73
+Accuracy for seed 6:  25.32
+Accuracy for seed 7:  25.86
+Accuracy for seed 8:  25.07
+Accuracy for seed 9:  25.17
+Accuracy for seed 10:  26.33
+Accuracy for seed 11:  25.06
+Accuracy for seed 12:  26.37
+Accuracy for seed 13:  24.25
+Accuracy for seed 14:  24.29
+Accuracy for seed 15:  25.30
+Accuracy for seed 16:  24.73
+Accuracy for seed 17:  25.92
+Accuracy for seed 18:  26.12
+Accuracy for seed 19:  25.53
+Origin Accuracy:  25.45
+sim_features.shape: torch.Size([10531, 60])
+Accuracy for seed 0: 32.22
+Accuracy for seed 1: 31.07
+Accuracy for seed 2: 32.61
+Accuracy for seed 3: 31.04
+Accuracy for seed 4: 34.97
+Accuracy for seed 5: 33.38
+Accuracy for seed 6: 31.49
+Accuracy for seed 7: 33.53
+Accuracy for seed 8: 33.07
+Accuracy for seed 9: 30.40
+Accuracy for seed 10: 33.33
+Accuracy for seed 11: 32.48
+Accuracy for seed 12: 31.00
+Accuracy for seed 13: 32.77
+Accuracy for seed 14: 32.88
+Accuracy for seed 15: 32.47
+Accuracy for seed 16: 32.67
+Accuracy for seed 17: 33.12
+Accuracy for seed 18: 32.60
+Accuracy for seed 19: 31.19
+Sim Accuracy:  32.42
