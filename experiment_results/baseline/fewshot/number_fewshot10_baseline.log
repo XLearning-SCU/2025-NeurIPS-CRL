@@ -1,0 +1,47 @@
+Namespace(gpu=0, data_path='C:\\AI_Projects\\CRL_Datasets', dataset='cards', seed=0, criterion='number', all_text=500, shots=10)
+C:\Users\wxz\anaconda3\envs\crl\lib\site-packages\torch\jit\_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+prompt: a poker card with the number of 
+Accuracy for seed 0:  45.89
+Accuracy for seed 1:  41.76
+Accuracy for seed 2:  41.32
+Accuracy for seed 3:  40.66
+Accuracy for seed 4:  41.63
+Accuracy for seed 5:  45.82
+Accuracy for seed 6:  40.73
+Accuracy for seed 7:  39.73
+Accuracy for seed 8:  38.88
+Accuracy for seed 9:  42.07
+Accuracy for seed 10:  41.95
+Accuracy for seed 11:  41.97
+Accuracy for seed 12:  41.70
+Accuracy for seed 13:  42.98
+Accuracy for seed 14:  40.79
+Accuracy for seed 15:  38.73
+Accuracy for seed 16:  45.79
+Accuracy for seed 17:  40.51
+Accuracy for seed 18:  41.03
+Accuracy for seed 19:  43.12
+Origin Accuracy:  41.85
+sim_features.shape: torch.Size([8029, 27])
+Accuracy for seed 0: 51.27
+Accuracy for seed 1: 52.59
+Accuracy for seed 2: 52.12
+Accuracy for seed 3: 51.17
+Accuracy for seed 4: 48.49
+Accuracy for seed 5: 50.46
+Accuracy for seed 6: 50.45
+Accuracy for seed 7: 53.50
+Accuracy for seed 8: 50.61
+Accuracy for seed 9: 52.44
+Accuracy for seed 10: 50.08
+Accuracy for seed 11: 50.26
+Accuracy for seed 12: 51.92
+Accuracy for seed 13: 49.08
+Accuracy for seed 14: 51.02
+Accuracy for seed 15: 50.28
+Accuracy for seed 16: 51.39
+Accuracy for seed 17: 51.87
+Accuracy for seed 18: 51.82
+Accuracy for seed 19: 51.18
+Sim Accuracy:  51.10

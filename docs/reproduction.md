@@ -6,8 +6,8 @@
 - 官方仓库：https://github.com/XLearning-SCU/2025-NeurIPS-CRL
 - 小组仓库：https://github.com/w-lucky52/SBO-CRL
 - 复现分支：`baseline`
-- 已完成：Clevr4-10k 四个条件（color、shape、texture、count）下 CLIP 与 CLIP+CRL 的聚类和 1/5/10-shot 分类实验。
-- 暂未复现：Cards、其他视觉语言模型及图像检索实验。
+- 已完成：Clevr4-10k 四个条件（color、shape、texture、count）下 CLIP 与 CLIP+CRL 的聚类和 1/5/10-shot 分类实验、Cards。
+- 暂未复现：其他视觉语言模型及图像检索实验。
 
 ## 2. 已验证的本地实验环境
 
@@ -172,3 +172,82 @@ findstr /C:"Origin Accuracy:" /C:"Sim Accuracy:" *fewshot*_baseline.log
 取得缓存后可以跳过图像和文本特征提取，直接运行聚类与分类实验。当前 `linear_probe.py` 仍会加载 CLIP 模型，因此运行原脚本进行分类时仍需安装 CLIP 并具备相应模型权重；独立实现的缓存评价程序可不加载模型。数据集、模型权重及大型特征缓存不直接提交 GitHub。
 
 后续改进实验应保留原始基线数据，使用相同的评价流程与随机种子，并另行保存改进实验结果。
+
+## Cards 数据集补充复现
+
+### 1. 数据集信息
+
+- 数据集：Cards
+- 图片数量：8029
+- Number：13个类别
+- Suits：4个类别
+- 模型：CLIP ViT-B/32
+- 实验随机种子：0～19
+
+### 2. 数据集目录结构
+
+```text
+CRL_Datasets/
+└── cards/
+    ├── instance/
+    ├── number/
+    └── suits/
+```
+
+本实验仅使用 number 和 suits 目录。
+
+### 3. 图像及文本特征提取
+
+在 Clustering & Few-shot 目录下执行：
+
+```cmd
+for %c in (number suits) do python image_embedding.py --gpu 0 --data_path "C:\AI_Projects\CRL_Datasets" --dataset cards --criterion %c
+
+for %c in (number suits) do python text_embedding.py --gpu 0 --data_path "C:\AI_Projects\CRL_Datasets" --dataset cards --criterion %c
+```
+
+数据集路径需要根据实际环境调整。
+
+### 4. 聚类实验
+
+```cmd
+for %c in (number suits) do python -u sim_embedding.py --gpu 0 --dataset cards --criterion %c > %c_clustering_baseline.log 2>&1
+```
+
+### 5. Few-shot 分类实验
+
+```cmd
+for %c in (number suits) do for %s in (1 5 10) do python -u linear_probe.py --gpu 0 --data_path "C:\AI_Projects\CRL_Datasets" --dataset cards --criterion %c --shots %s > %c_fewshot%s_baseline.log 2>&1
+```
+
+### 6. 聚类实验结果
+
+| Criterion | Method | Dimension | NMI (%) | ACC (%) | ARI (%) |
+|---|---|---:|---:|---:|---:|
+| Number | CLIP | 512 | 16.34 | 18.65 | 8.31 |
+| Number | CLIP+CRL | 27 | 24.76 | 28.45 | 12.19 |
+| Suits | CLIP | 512 | 16.44 | 43.63 | 12.87 |
+| Suits | CLIP+CRL | 46 | 38.65 | 64.57 | 35.95 |
+
+### 7. Few-shot 分类实验结果
+
+| Criterion | Method | 1-shot (%) | 5-shot (%) | 10-shot (%) |
+|---|---|---:|---:|---:|
+| Number | CLIP | 20.63 | 33.75 | 41.85 |
+| Number | CLIP+CRL | 17.67 | 44.52 | 51.10 |
+| Suits | CLIP | 37.64 | 56.35 | 65.99 |
+| Suits | CLIP+CRL | 37.12 | 67.18 | 72.65 |
+
+### 8. 复现结论
+
+已完成 Clevr4-10k 和 Cards 两个数据集、六个条件下
+CLIP 与 CLIP+CRL 的聚类及 Few-shot 分类实验。
+
+Cards 分类结果与原论文高度一致。
+Suits 条件下的 CRL 聚类结果存在一定数值偏差，
+具体原因尚未确定。
+
+全部实验结果保存在 experiment_results/baseline/ 目录中，
+包括24份原始日志和72项实验指标。
+
+其他视觉语言模型及图像检索实验暂未复现。

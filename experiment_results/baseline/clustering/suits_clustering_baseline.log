@@ -1,0 +1,46 @@
+Namespace(gpu=0, data_path='/xlearning/honglin/datasets/multi-label', dataset='cards', seed=0, criterion='suits', all_text=500, shots=10)
+original image features:
+nmi: 17.20, acc: 44.02, ari: 13.34
+nmi: 17.20, acc: 44.03, ari: 13.35
+nmi: 17.63, acc: 44.70, ari: 13.60
+nmi: 17.20, acc: 44.03, ari: 13.35
+nmi: 17.53, acc: 44.70, ari: 13.61
+nmi: 17.40, acc: 44.30, ari: 13.49
+nmi: 7.87, acc: 37.34, ari: 7.48
+nmi: 17.28, acc: 44.15, ari: 13.40
+nmi: 17.65, acc: 44.71, ari: 13.62
+nmi: 7.87, acc: 37.34, ari: 7.48
+nmi: 17.53, acc: 44.54, ari: 13.62
+nmi: 17.63, acc: 44.70, ari: 13.60
+nmi: 17.21, acc: 44.04, ari: 13.36
+nmi: 17.20, acc: 44.03, ari: 13.35
+nmi: 17.20, acc: 44.03, ari: 13.35
+nmi: 17.31, acc: 44.21, ari: 13.42
+nmi: 17.44, acc: 44.34, ari: 13.53
+nmi: 17.20, acc: 44.02, ari: 13.34
+nmi: 17.65, acc: 44.71, ari: 13.62
+nmi: 17.63, acc: 44.70, ari: 13.60
+nmi_mean:  16.44, acc_mean:  43.63, ari_mean:  12.87
+torch.Size([8029, 46])
+new features:
+nmi: 35.39, acc: 56.35, ari: 30.73
+nmi: 35.28, acc: 56.37, ari: 30.74
+nmi: 35.25, acc: 55.82, ari: 30.53
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 35.15, acc: 55.80, ari: 30.39
+nmi: 35.39, acc: 56.35, ari: 30.73
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 35.06, acc: 55.85, ari: 30.43
+nmi: 42.00, acc: 73.00, ari: 41.25
+nmi: 42.09, acc: 73.23, ari: 41.48
+nmi: 42.14, acc: 73.26, ari: 41.52
+nmi: 35.20, acc: 55.82, ari: 30.47
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 35.28, acc: 55.85, ari: 30.49
+nmi: 35.39, acc: 56.35, ari: 30.73
+nmi: 35.39, acc: 56.35, ari: 30.73
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi: 41.99, acc: 73.00, ari: 41.25
+nmi_mean:  38.65, acc_mean:  64.57, ari_mean:  35.95
